@@ -1,4 +1,3 @@
-Welcome to the HomepageBuilder wiki!
 # 从 0 开始教你构建主页
 ## 准备工作
 ### 安装 Python
