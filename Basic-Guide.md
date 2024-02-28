@@ -7,7 +7,7 @@ Welcome to the HomepageBuilder wiki!
 你可以通过 GitHub Releases 或 Git Clone 下载构建器的源码 
 #### 通过 Release
 1. 打开 [HomepageBuilder 的最新发布版](https://github.com/Light-Beacon/HomepageBuilder/releases/latest)
-2. 下载 Sorce code 文件（如果不知道下哪个好就下 zip）
+2. 下载 Source code 文件（如果不知道下哪个好就下 zip）
 3. 解压下载的文件到想存放的位置下
 #### 通过 Git Clone
 1. 在存放位置处运行 `git clone https://github.com/Light-Beacon/HomepageBuilder.git`
@@ -63,6 +63,7 @@ fill: # 这些内容在进阶教程会有讲解，现在照做就好。
 # 我的第一张卡片
 ## EXAMPLE
 > 越过长城，走向世界！
+
 * Hello World!
 * Bonjour Le Monde!
 * Ciao Mondo！
