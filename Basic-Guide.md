@@ -9,7 +9,7 @@
 2. 下载 Source code 文件（如果不知道下哪个好就下 zip）
 3. 解压下载的文件到想存放的位置下
 #### 通过 Git Clone
-1. 在存放位置处运行 `git clone https://github.com/Light-Beacon/HomepageBuilder.git` .
+1. 在存放位置处运行 `git clone https://github.com/Light-Beacon/HomepageBuilder.git .`
 ### 安装依赖
 运行在文件夹以下命令以安装依赖
 ```bash
