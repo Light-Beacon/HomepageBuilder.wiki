@@ -30,7 +30,7 @@ pip install -r requirements.txt
 
 * Libraries - 卡片库文件夹 - *用来储存卡片信息*
 * Pages - 页面文件夹 - *用来存储页面信息*
-* Resource - 资源包文件夹
+* Resources - 资源包文件夹
 * Project.yml - 工程的描述文件
 
 我们先找一个文件夹创建这些东西来继续我们的教程
@@ -81,7 +81,7 @@ cards:
 ## 构建主页
 现在我们在解压后的目录下运行
 ```bash
-python3 main.py -o <Project.yml的路径> -w <输出文件路径>
+python main.py -o <Project.yml的路径> -w <输出文件路径>
 ```
 *⚠️ 注意： 这个仅仅是当前版本写法 之后会更改*
 
