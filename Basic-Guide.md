@@ -14,7 +14,7 @@
 git clone https://github.com/Light-Beacon/HomepageBuilder.git .
 ```
 ### 安装依赖
-运行在文件夹以下命令以安装依赖
+在文件夹下运行以下命令以安装依赖
 ```bash
 pip install -r requirements.txt
 ```
